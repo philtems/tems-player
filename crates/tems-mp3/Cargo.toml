@@ -1,0 +1,18 @@
+[package]
+name = "tems-mp3"
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+description = "Self-contained MP3 and mp3PRO codec crate with embedded OxideAV core/MPEG Layer III implementation, format detection, encoding status/progress, and mp3PRO SBR extension handling"
+keywords = ["audio", "mp3", "mp3pro", "codec", "sbr"]
+categories = ["multimedia::audio", "multimedia::encoding"]
+
+[lib]
+doctest = false
+
+[dependencies]
+# Dependencies of the integrated OxideAV core types/registries.
+bytemuck = "1"
+serde_json = "1"
+thiserror = "2"

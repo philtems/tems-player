@@ -1,0 +1,22 @@
+[package]
+name = "taa"
+version = "2026.1.2"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Philippe TEMESI"]
+description = "TeMS Advanced Audio: an MDCT audio codec"
+license = "GPL-2.0-or-later"
+readme = "README.md"
+keywords = ["audio", "codec", "taa", "mdct"]
+categories = ["multimedia::audio", "compression"]
+
+[lib]
+name = "taa"
+path = "src/lib.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

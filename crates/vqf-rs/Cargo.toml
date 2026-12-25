@@ -1,0 +1,53 @@
+[workspace]
+members = ["capi"]
+default-members = ["."]
+resolver = "2"
+
+[package]
+name = "twinvq"
+# Product/display version is 2026.1.05.  Cargo/SemVer does not allow a
+# leading zero in the patch component, so the manifest uses 2026.1.5.
+version = "2026.1.5"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Philippe TEMESI"]
+description = "Pure Rust VQF (TwinVQ) demuxer, decoder and encoder"
+license = "LGPL-2.1-or-later"
+homepage = "https://www.tems.be"
+keywords = ["vqf", "twinvq", "audio", "codec", "encoder"]
+categories = ["multimedia::audio", "multimedia::encoding"]
+readme = "docs/README.md"
+exclude = ["refsoft990809.tgz"]
+
+[features]
+default = ["full"]
+# Decoder, container reader and `decode_vqf`.
+decode = []
+# Encoder (pulls in Rayon for parallel division search).
+encode = ["dep:rayon"]
+# Both directions.
+full = ["decode", "encode"]
+
+[dependencies]
+rayon = { version = "1.10", optional = true }
+rustfft = "6.4"
+
+[[example]]
+name = "dump_f32"
+required-features = ["decode"]
+
+[[example]]
+name = "vqf2wav"
+required-features = ["decode"]
+
+[[example]]
+name = "tone2vqf"
+required-features = ["encode"]
+
+[[example]]
+name = "bench_encoder"
+required-features = ["encode"]
+
+[profile.release]
+lto = true
+codegen-units = 1

@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = ["blr-core", "blr-opus", "blr-mp3", "blr-vorbis", "blr"]
+exclude = ["tools/opus-spike"]
+
+[workspace.package]
+version = "2026.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "GPL-3.0-only"
+repository = "https://github.com/iczelia/balrogg"
+homepage = "https://www.tems.be"
+authors = ["Philippe TEMESI"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"

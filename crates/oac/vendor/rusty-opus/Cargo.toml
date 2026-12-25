@@ -1,0 +1,24 @@
+[package]
+name = "oac-opus-core"
+version = "1.2.1"
+edition = "2024"
+rust-version = "1.85"
+authors = ["jinti<shenjindi@fourz.cn>", "Remade-With-Rust"]
+description = "Pure-Rust Opus audio codec (RFC 6716): encoder and decoder, SILK/CELT/Hybrid, SIMD-accelerated, zero dependencies"
+license = "BSD-3-Clause"
+repository = "https://github.com/Remade-With-Rust/rusty-opus"
+documentation = "https://docs.rs/rusty-opus"
+readme = "README.md"
+keywords = ["opus", "audio", "codec", "decoder", "encoder"]
+categories = ["multimedia::audio", "multimedia::encoding"]
+
+# Vendored copy of rusty-opus 1.2.1, used as the Opus-compatible codec core
+# for the OAC crate. Kept unmodified for now; OAC-specific changes live in
+# the `oac` crate so that upstream fixes stay easy to merge.
+[features]
+profile = []
+research = []
+
+[lib]
+name = "oac_opus_core"
+path = "src/lib.rs"

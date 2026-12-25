@@ -1,0 +1,13 @@
+[package]
+name = "ytdl-login"
+version = "0.1.0"
+edition = "2021"
+description = "Fenêtre de connexion WebView YouTube pour la bibliothèque ytdl"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+tao = "0.38"
+thiserror = "2"
+wry = "0.58"
+ytdl = { path = ".." }

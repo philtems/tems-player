@@ -1,0 +1,20 @@
+[package]
+name = "blr"
+description = "Unified balrogg API for Opus, MP3 and Vorbis archives"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+
+[lib]
+name = "blr"
+path = "src/lib.rs"
+
+[dependencies]
+blr-core = { path = "../blr-core" }
+blr-mp3 = { path = "../blr-mp3" }
+blr-opus = { path = "../blr-opus" }
+blr-vorbis = { path = "../blr-vorbis" }

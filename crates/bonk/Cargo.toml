@@ -1,0 +1,27 @@
+[package]
+name = "bonk"
+version = "2026.1.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Philippe TEMESI"]
+description = "Pure Rust encoder/decoder for the Bonk lossy/lossless audio format"
+license = "GPL-2.0-or-later"
+readme = "README.md"
+homepage = "https://www.tems.be"
+keywords = ["audio", "codec", "bonk", "lossless", "compression"]
+categories = ["multimedia::audio", "compression"]
+
+[lib]
+name = "bonk"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bonk"
+path = "src/bin/bonk.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

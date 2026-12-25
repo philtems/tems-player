@@ -1,0 +1,960 @@
+case start=0 c=1 lm=0 trim=0 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 5 8 8 6 1 -2 4 2 17 13 17 12 19 10 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=1 lm=0 trim=0 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 7 3 8 7 23 19 24 20 35 28 23 38 31 32 34 32 0
+ebits 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+fine 0 1 0 1 1 1 0 1 1 1 1 1 1 1 1 0 1 0 0 1 0
+case start=0 c=1 lm=0 trim=0 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 8 8 8 26 30 33 29 44 45 40 56 49 59 78 71 0
+ebits 0 2 1 1 0 0 0 1 1 0 0 0 1 0 0 1 1 1 1 1 0
+fine 0 1 1 1 0 1 0 1 1 0 0 0 1 0 0 1 1 1 1 0 0
+case start=0 c=1 lm=0 trim=3 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 6 1 6 3 15 10 15 11 13 0 0 0 0 0 0 0 0
+ebits 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=1 lm=0 trim=3 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 8 8 8 33 25 30 25 41 33 25 37 26 25 8 0 0
+ebits 1 1 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+fine 1 0 0 1 0 1 1 0 0 1 0 1 0 1 1 0 1 0 0 1 0
+case start=0 c=1 lm=0 trim=3 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 8 8 8 30 33 28 31 47 47 40 53 52 50 60 57 0
+ebits 1 2 2 1 1 0 1 1 1 0 1 0 1 0 0 1 0 1 1 1 0
+fine 0 0 1 0 1 0 1 1 1 0 1 0 1 0 0 1 0 1 1 0 0
+case start=0 c=1 lm=0 trim=6 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 5 7 4 16 9 12 9 10 0 0 0 0 0 0 0 0
+ebits 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=1 lm=0 trim=6 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 8 8 8 31 31 26 28 46 34 24 32 16 0 0 0 0
+ebits 1 2 2 1 1 0 1 1 1 0 1 0 0 0 0 0 0 0 0 0 0
+fine 0 0 1 0 1 0 1 1 1 0 1 0 0 1 1 1 1 1 0 0 0
+case start=0 c=1 lm=0 trim=6 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 8 8 8 38 27 31 26 50 48 40 50 47 48 40 43 0
+ebits 2 2 3 2 1 1 1 1 1 1 1 1 1 0 0 1 0 0 1 1 0
+fine 0 0 1 1 0 1 0 1 0 1 1 1 1 0 0 1 0 0 1 1 0
+case start=0 c=1 lm=0 trim=9 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 7 5 7 5 14 10 11 9 12 0 0 0 0 0 0 0 0
+ebits 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=1 lm=0 trim=9 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 8 8 8 33 33 26 28 45 35 23 13 0 0 0 0 0
+ebits 2 3 2 2 1 1 1 1 1 0 1 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 1 0 1 0 1 1 0 1 0 0 1 1 1 1 1 0 0 0
+case start=0 c=1 lm=0 trim=9 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 8 8 8 8 8 8 8 8 40 35 37 30 57 45 42 51 43 42 26 0 0
+ebits 2 4 3 2 2 1 2 1 2 1 1 1 1 1 0 1 0 0 0 1 0
+fine 0 1 1 0 1 0 1 0 1 0 0 1 1 1 0 1 0 0 0 1 0
+case start=0 c=1 lm=1 trim=0 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 18 21 17 13 10 5 11 6 8 3 8 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=0 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 29 33 29 24 20 16 22 19 33 27 31 26 40 27 16 20 8 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 1 1 1 1 1 1 1 1 1 0 0 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=0 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 26 30 27 30 25 21 27 23 41 36 38 33 48 46 37 47 35 36 34 0 0
+ebits 1 1 1 0 0 0 0 0 0 0 0 0 1 0 0 1 1 1 1 1 1
+fine 1 1 1 0 1 1 0 1 0 1 0 1 1 0 0 1 1 1 0 0 0
+case start=0 c=1 lm=1 trim=3 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 18 20 17 14 12 8 11 8 11 1 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=3 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 30 33 27 30 26 21 26 22 35 28 31 23 34 22 0 8 0 0 0 0 0
+ebits 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 0 1 1 1 1 1 1 1 1 0 1 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=3 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 37 40 35 30 33 28 33 30 44 44 47 40 59 51 38 40 27 8 0 0 0
+ebits 1 1 1 1 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 0 0
+fine 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 0 0
+case start=0 c=1 lm=1 trim=6 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 14 15 13 12 10 8 9 7 12 10 2 2 4 2 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=6 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 37 39 33 28 31 26 29 23 38 29 27 22 26 0 0 0 0 0 0 0 0
+ebits 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 1 1 0 1 0 1 0 1 1 1 0 1 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=6 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 38 41 34 36 31 26 30 33 50 50 51 43 59 48 30 24 0 0 0 0 0
+ebits 2 2 2 1 1 1 1 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+fine 1 1 1 0 1 1 1 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=9 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 13 13 12 11 9 8 9 7 13 9 8 0 8 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=9 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 34 35 31 26 31 26 28 23 39 31 28 24 32 0 0 0 0 0 0 0 0
+ebits 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 0 1 1 0 1 0 1 0 1 1 1 0 1 1 0 0 0 0 0 0
+case start=0 c=1 lm=1 trim=9 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 46 49 41 35 38 32 34 28 54 51 50 41 55 34 20 0 0 0 0 0 0
+ebits 2 2 2 2 1 1 1 1 1 0 0 0 1 0 0 0 0 0 0 0 0
+fine 0 0 1 1 0 1 1 1 1 0 0 0 1 0 1 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=0 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 26 26 21 16 12 6 11 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=0 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 43 45 39 31 26 21 27 22 38 30 32 24 26 8 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+fine 0 0 0 1 1 1 1 1 0 0 0 1 1 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=0 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 51 46 49 42 35 30 35 31 49 50 52 45 60 39 22 28 0 0 0 0 0
+ebits 0 1 0 0 0 0 0 0 1 0 0 0 1 1 1 1 1 0 0 0 0
+fine 0 1 0 0 1 1 1 1 1 0 0 0 1 1 1 0 1 0 0 0 0
+case start=0 c=1 lm=2 trim=3 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 21 21 18 16 13 10 11 1 9 0 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=3 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 48 47 48 42 36 29 31 23 34 26 19 13 8 0 0 0 0 0 0 0 0
+ebits 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 0 0 1 1 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=3 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 59 62 52 45 47 40 43 37 53 50 49 38 47 26 8 0 0 0 0 0 0
+ebits 1 1 1 1 0 0 0 0 1 0 0 0 1 1 0 1 0 0 0 0 0
+fine 0 0 1 1 0 0 0 0 1 0 0 0 1 1 0 1 0 0 0 0 0
+case start=0 c=1 lm=2 trim=6 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 16 16 14 13 11 9 10 1 10 10 2 2 4 2 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=6 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 51 49 45 40 35 29 30 23 38 30 23 19 8 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 1 1 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=6 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 59 72 65 56 49 48 50 39 55 52 43 36 32 8 0 0 0 0 0 0 0
+ebits 1 1 1 1 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+fine 0 1 0 1 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=9 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 14 13 12 11 10 9 9 1 10 10 10 2 9 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=9 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 44 42 39 35 32 28 27 22 38 33 28 23 21 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+fine 0 0 0 1 1 1 1 1 0 0 0 1 1 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=2 trim=9 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 59 66 59 53 47 48 47 38 57 48 47 41 46 0 0 0 0 0 0 0 0
+ebits 1 1 1 1 1 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0
+fine 0 0 1 1 1 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=0 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 34 29 21 15 9 1 9 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=0 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 56 52 49 40 33 26 29 23 26 14 16 8 0 0 0 0 0 0 0 0 0
+ebits 1 1 0 0 0 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 0
+fine 1 1 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=0 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 64 66 57 51 43 37 42 38 59 49 48 38 56 0 0 0 0 0 0 0 0
+ebits 1 1 1 0 0 0 0 0 1 1 1 1 1 1 0 0 0 0 0 0 0
+fine 0 1 1 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=3 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 25 22 20 17 14 9 9 1 2 1 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=3 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 64 65 56 55 46 35 34 19 10 2 2 2 4 2 0 0 0 0 0 0 0
+ebits 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=3 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 64 77 77 66 57 54 53 41 53 38 33 19 0 0 0 0 0 0 0 0 0
+ebits 1 1 1 1 1 0 0 0 1 1 1 1 1 1 0 0 0 0 0 0 0
+fine 0 0 1 1 1 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=6 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 20 18 17 15 13 9 9 1 10 8 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=6 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 50 54 49 44 39 33 31 24 30 23 10 9 0 0 0 0 0 0 0 0 0
+ebits 1 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+fine 1 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=6 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 64 77 78 67 59 49 53 40 56 43 25 21 0 0 0 0 0 0 0 0 0
+ebits 1 1 1 1 1 1 0 0 1 1 1 1 1 0 0 0 0 0 0 0 0
+fine 0 0 1 1 1 1 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=9 total=120
+result coded=21 balance=0 intensity=0 dual=0
+pulses 16 15 14 13 9 9 9 1 10 8 8 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=9 total=420
+result coded=21 balance=0 intensity=0 dual=0
+pulses 50 46 43 39 36 31 29 24 33 27 20 10 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 0
+fine 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0
+case start=0 c=1 lm=3 trim=9 total=720
+result coded=21 balance=0 intensity=0 dual=0
+pulses 64 71 64 58 52 52 49 40 61 50 37 32 4 4 2 0 0 0 0 0 0
+ebits 1 1 1 1 1 0 0 0 1 1 1 1 1 0 0 0 0 0 0 0 0
+fine 0 1 1 1 1 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=0 trim=0 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 13 7 10 6 3 -2 5 3 23 2 2 2 2 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=0 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 10 5 10 7 41 35 30 33 51 36 24 30 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=0 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 16 9 14 10 47 39 34 37 64 52 42 60 46 46 41 23 0
+ebits 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+fine 0 0 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 0
+case start=0 c=2 lm=0 trim=3 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 14 9 13 9 5 1 5 2 18 0 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=3 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 16 10 15 10 45 38 31 32 49 34 0 0 0 0 0 0 0
+ebits 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=3 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 16 16 16 16 62 50 43 45 74 58 43 55 29 25 0 0 0
+ebits 1 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 1 0 1 1 0 0 1 1 1 0 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=6 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 1 1 1 1 1 1 1 1 2 2 2 2 4 4 4 6 6 8 12 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 0
+case start=0 c=2 lm=0 trim=6 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 16 16 16 16 60 39 29 32 40 0 0 0 0 0 0 0 0
+ebits 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 1 0 1 0 1 0 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=6 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 16 16 16 16 65 55 47 47 76 58 39 33 0 0 0 0 0
+ebits 1 2 1 1 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 0 1 0 1 0 1 0 1 1 0 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=9 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 1 1 1 1 1 1 1 1 2 2 2 2 4 4 4 6 6 8 12 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 0
+case start=0 c=2 lm=0 trim=9 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 16 16 16 16 49 37 28 30 40 0 0 0 0 0 0 0 0
+ebits 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 1 1 0 0 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=0 trim=9 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 16 16 16 16 16 16 16 16 60 59 48 47 73 42 27 0 0 0 0 0 0
+ebits 2 2 2 1 2 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 1 0 1 0 1 1 1 0 1 1 0 1 1 1 1 1 0 0 0
+case start=0 c=2 lm=1 trim=0 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 24 16 20 1 1 1 1 1 2 2 2 2 3 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=0 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 49 41 41 35 30 24 29 23 35 27 19 18 4 1 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=0 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 57 50 53 45 38 33 38 34 60 51 43 44 68 42 20 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 0 1 1 1 1 1 1 1 1 1 0 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=3 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 21 17 19 1 1 1 1 1 2 2 2 2 4 2 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=3 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 58 47 51 44 38 30 32 22 32 22 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=3 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 53 64 63 56 50 42 45 37 60 50 35 33 44 28 0 0 0 0 0 0 0
+ebits 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=6 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 20 17 18 1 1 1 1 1 2 2 2 2 4 4 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=6 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 43 37 38 34 31 26 26 21 34 29 19 19 19 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=6 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 53 53 54 63 56 48 48 38 62 51 32 34 36 0 0 0 0 0 0 0 0
+ebits 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 1 0 0 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=9 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 17 1 1 1 1 1 1 1 2 2 2 2 4 4 4 6 6 8 12 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=9 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 39 35 35 32 29 25 25 21 35 29 21 21 29 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=1 trim=9 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 53 63 63 57 52 45 44 37 63 53 39 39 52 0 0 0 0 0 0 0 0
+ebits 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 1 1 1 1 1 1 1 1 0 1 1 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=0 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 30 18 22 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=0 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 69 54 50 43 36 27 29 22 29 17 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=0 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 74 73 68 58 50 42 45 38 59 47 35 30 25 16 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+fine 0 0 1 1 1 1 1 1 0 1 1 1 1 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=3 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 22 18 18 1 1 1 1 1 2 2 2 2 4 1 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=3 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 63 52 52 46 40 32 30 20 25 16 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=3 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 74 87 90 78 68 56 54 38 56 42 2 2 20 4 4 1 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 1 1 1 1 0 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=6 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 20 18 17 1 1 1 1 1 2 2 2 2 4 4 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=6 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 47 41 41 37 33 28 27 21 35 29 18 18 1 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=6 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 74 74 72 65 58 50 47 37 61 50 31 31 26 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 1 1 1 1 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=9 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 18 1 1 1 1 1 1 1 2 2 2 2 4 4 4 6 6 8 11 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=9 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 38 34 33 30 27 24 23 19 33 29 21 21 28 4 4 6 2 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=2 trim=9 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 72 64 63 57 52 46 43 36 62 53 40 38 34 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 0 0 1 1 1 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=0 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 40 1 1 1 1 1 1 1 2 2 2 2 4 4 4 6 3 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=0 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 79 67 56 46 37 27 29 19 16 0 0 0 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=0 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 79 92 90 74 63 50 50 38 36 18 18 18 2 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0
+fine 0 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=3 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 23 18 18 1 1 1 1 1 2 2 2 2 4 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=3 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 77 62 60 52 45 35 30 1 2 2 2 2 4 2 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=3 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 79 92 105 109 90 70 60 32 17 2 2 2 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=6 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 18 1 1 1 1 1 1 1 2 2 2 2 4 4 4 6 6 8 11 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=6 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 53 46 44 40 36 31 28 21 19 28 2 2 4 4 2 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=6 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 79 80 76 69 62 53 48 37 43 32 26 26 4 4 4 1 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=9 total=120
+result coded=21 balance=0 intensity=1 dual=0
+pulses 19 17 1 1 1 1 1 1 2 2 2 2 4 4 4 6 6 2 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=9 total=420
+result coded=21 balance=0 intensity=1 dual=0
+pulses 44 39 38 35 31 28 25 21 21 30 16 16 0 0 0 0 0 0 0 0 0
+ebits 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+fine 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+case start=0 c=2 lm=3 trim=9 total=720
+result coded=21 balance=0 intensity=1 dual=0
+pulses 75 67 64 59 54 48 43 36 46 37 22 20 4 4 4 6 6 1 0 0 0
+ebits 0 0 0 0 0 0 0 0 1 1 1 1 1 0 0 0 0 0 0 0 0
+fine 0 0 0 0 0 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0
+case start=17 c=1 lm=0 trim=0 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 39 35 30 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1
+case start=17 c=1 lm=0 trim=0 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 93 131 140 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=0 trim=0 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 150 210 280 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=0 trim=3 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 42 33 29 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1
+case start=17 c=1 lm=0 trim=3 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101 138 133 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=0 trim=3 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 148 214 278 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=0 trim=6 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 46 32 26 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1
+case start=17 c=1 lm=0 trim=6 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 108 132 132 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=0 trim=6 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 152 215 273 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=0 trim=9 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 51 33 20 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1
+case start=17 c=1 lm=0 trim=9 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 106 137 129 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+case start=17 c=1 lm=0 trim=9 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 158 219 263 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=1 trim=0 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 44 44 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=1 lm=1 trim=0 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 114 140 118 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=1 trim=0 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 171 240 253 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=1 lm=1 trim=3 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 53 43 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+case start=17 c=1 lm=1 trim=3 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 118 139 115 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=1 trim=3 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 181 244 239 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=1 lm=1 trim=6 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 60 36 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+case start=17 c=1 lm=1 trim=6 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 123 135 114 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=1 trim=6 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 188 247 229 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=1 lm=1 trim=9 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66 30 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+case start=17 c=1 lm=1 trim=9 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 133 112 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=1 trim=9 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 196 250 218 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=17 c=1 lm=2 trim=0 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 63 4 5 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=1 lm=2 trim=0 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 109 130 125 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+case start=17 c=1 lm=2 trim=0 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 191 255 218 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=1 lm=2 trim=3 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 85 3 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=17 c=1 lm=2 trim=3 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 118 126 120 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+case start=17 c=1 lm=2 trim=3 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 201 247 216 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=1 lm=2 trim=6 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 88 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+case start=17 c=1 lm=2 trim=6 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 135 122 107 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+case start=17 c=1 lm=2 trim=6 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 210 242 212 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=17 c=1 lm=2 trim=9 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 96 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 1 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+case start=17 c=1 lm=2 trim=9 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 170 154 40 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=1 lm=2 trim=9 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 218 238 208 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=17 c=1 lm=3 trim=0 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 20 20 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0
+case start=17 c=1 lm=3 trim=0 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 166 180 2 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=1 lm=3 trim=0 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 196 223 229 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=1 lm=3 trim=3 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 20 20 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0
+case start=17 c=1 lm=3 trim=3 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 189 175 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 1 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=1 lm=3 trim=3 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 216 215 217 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=1 lm=3 trim=6 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 102 2 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=1 lm=3 trim=6 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 217 147 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 1 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=1 lm=3 trim=6 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 250 204 194 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=1 lm=3 trim=9 total=120
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 96 0 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 1 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=1 lm=3 trim=9 total=420
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 272 40 44 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+case start=17 c=1 lm=3 trim=9 total=720
+result coded=20 balance=0 intensity=0 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 277 282 57 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=2 lm=0 trim=0 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 38 39 11 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1
+case start=17 c=2 lm=0 trim=0 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 102 143 111 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+case start=17 c=2 lm=0 trim=0 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 171 246 239 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=0 trim=3 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 52 36 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+case start=17 c=2 lm=0 trim=3 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 107 140 109 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+case start=17 c=2 lm=0 trim=3 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 180 249 227 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=0 trim=6 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 65 39 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=0 trim=6 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 111 138 107 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+case start=17 c=2 lm=0 trim=6 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 187 252 217 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=0 trim=9 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 64 40 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=0 trim=9 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 115 135 106 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+case start=17 c=2 lm=0 trim=9 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 195 238 207 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+case start=17 c=2 lm=1 trim=0 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 12 8 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+case start=17 c=2 lm=1 trim=0 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 103 123 98 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0
+case start=17 c=2 lm=1 trim=0 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 186 231 191 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=2 lm=1 trim=3 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 55 12 5 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+case start=17 c=2 lm=1 trim=3 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 116 119 89 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0
+case start=17 c=2 lm=1 trim=3 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 194 226 188 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=2 lm=1 trim=6 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 77 11 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+case start=17 c=2 lm=1 trim=6 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 138 121 81 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 2 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1
+case start=17 c=2 lm=1 trim=6 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 203 221 184 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=2 lm=1 trim=9 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 61 11 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+case start=17 c=2 lm=1 trim=9 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 158 123 75 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=1 trim=9 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 211 231 182 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+case start=17 c=2 lm=2 trim=0 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 43 12 1 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=2 trim=0 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 109 102 97 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=2 lm=2 trim=0 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 175 203 214 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+case start=17 c=2 lm=2 trim=3 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 77 11 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=2 trim=3 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 164 111 33 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=2 lm=2 trim=3 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 201 200 191 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+case start=17 c=2 lm=2 trim=6 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 75 12 1 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=2 trim=6 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 201 102 5 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+case start=17 c=2 lm=2 trim=6 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 240 186 166 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+case start=17 c=2 lm=2 trim=9 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 60 12 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+case start=17 c=2 lm=2 trim=9 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 229 89 6 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 1 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+case start=17 c=2 lm=2 trim=9 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 263 204 125 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+case start=17 c=2 lm=3 trim=0 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10 12 2 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=17 c=2 lm=3 trim=0 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 138 164 6 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 1 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+case start=17 c=2 lm=3 trim=0 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 171 200 205 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+case start=17 c=2 lm=3 trim=3 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 1 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=2 lm=3 trim=3 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 229 25 22 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+case start=17 c=2 lm=3 trim=3 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 268 224 52 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
+case start=17 c=2 lm=3 trim=6 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 1 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=2 lm=3 trim=6 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 268 6 2 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 2 2 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+case start=17 c=2 lm=3 trim=6 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 268 224 36 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0
+case start=17 c=2 lm=3 trim=9 total=120
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 2 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+case start=17 c=2 lm=3 trim=9 total=420
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 268 8 0 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 2 3 0
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1
+case start=17 c=2 lm=3 trim=9 total=720
+result coded=20 balance=0 intensity=17 dual=0
+pulses 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 268 265 11 0
+ebits 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 3 3 1
+fine 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0

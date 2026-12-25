@@ -1,0 +1,17 @@
+[package]
+name = "blr-mp3"
+description = "Pure-Rust MP3 support for balrogg 1.7 archives"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+
+[lib]
+name = "blr_mp3"
+path = "src/lib.rs"
+
+[dependencies]
+blr-core = { path = "../blr-core" }

@@ -1,0 +1,26 @@
+[package]
+name = "celt-rs"
+version = "2026.2.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Philippe TEMESI"]
+description = "A pure-Rust encoder, decoder and Ogg container for the CELT audio codec"
+license = "BSD-2-Clause"
+homepage = "https://www.tems.be"
+keywords = ["audio", "codec", "celt", "ogg", "opus"]
+categories = ["multimedia::audio", "encoding"]
+
+[lib]
+name = "celt"
+path = "src/lib.rs"
+
+[features]
+default = []
+# Parallel batch helpers for independent CELT/Ogg streams.  A single CELT
+# stream is inherently sequential (entropy coder + inter-frame prediction).
+rayon = ["dep:rayon"]
+
+[dependencies]
+rayon = { version = "1", optional = true }
+
+[dev-dependencies]

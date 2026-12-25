@@ -1,0 +1,31 @@
+[workspace]
+members = ["ytdl-login"]
+resolver = "2"
+
+[package]
+name = "ytdl"
+version = "0.1.0"
+edition = "2021"
+description = "Bibliothèque et CLI pour lister les formats et télécharger des vidéos/audio YouTube"
+license = "MIT OR Apache-2.0"
+repository = ""
+publish = false
+
+[lib]
+name = "ytdl"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ytdl"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+futures-util = "0.3"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha1 = "0.10"
+thiserror = "2"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "process", "rt-multi-thread", "time"] }
+url = "2"

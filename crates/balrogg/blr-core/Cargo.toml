@@ -1,0 +1,17 @@
+[package]
+name = "blr-core"
+description = "Foundation for a pure-Rust balrogg (v1.7 archive format) recompressor: range coder, CRC, archive container"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+
+[lib]
+name = "blr_core"
+path = "src/lib.rs"
+
+[dependencies]
+# Intentionally none: the core is pure Rust and builds offline.

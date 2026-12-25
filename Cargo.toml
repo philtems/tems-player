@@ -1,13 +1,23 @@
 [package]
 name = "tems-player"
-version = "0.2.0"
+version = "2.7.0"
 edition = "2021"
+default-run = "tems-player"
+rust-version = "1.95"
 authors = ["Philippe TEMESI <contact@tems.be>"]
-license = "MIT"
+
+[[bin]]
+name = "tems-player"
+path = "src/main.rs"
+
+[[bin]]
+name = "ytdl-login"
+path = "crates/ytdlp/ytdl-login/src/bin/ytdl-login.rs"
 
 [dependencies]
 clap = { version = "4.4", features = ["derive"] }
-opus = "0.3"
+rusty-opus = "1.1"
+fdk-aac-rs = { version = "0.1", default-features = false, features = ["decoder"] }
 ogg = "0.9"
 anyhow = "1.0"
 console = "0.15"
@@ -18,10 +28,75 @@ rand = "0.8"
 cpal = "0.15.3"
 eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
 rfd = "0.15"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "blocking"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+futures-util = "0.3"
+radiobrowser = { version = "0.6", default-features = false, features = ["blocking", "rustls"] }
+russh = { version = "0.63", default-features = false, features = ["ring", "rsa"] }
+russh-sftp = "3.0"
+url = "2.5"
+percent-encoding = "2.3"
+roxmltree = "0.21"
+ape-decoder = "0.3"
+dsd-reader = "0.4"
+dsd-pcm = "0.1"
+wavicle = { version = "0.2", default-features = false, features = ["decode"] }
+tems-mp3 = { path = "crates/tems-mp3" }
+twinvq = { path = "crates/vqf-rs" }
+bonk = { path = "crates/bonk" }
+taa = { path = "crates/taa" }
+openfrog = { path = "crates/openfrog" }
+blr = { path = "crates/balrogg/blr" }
+oac = { path = "crates/oac/oac" }
+celt = { package = "celt-rs", path = "crates/celt-rs" }
+oxideav-core = "0.1"
+automix = { path = "crates/automix" }
+ytdl = { path = "crates/ytdlp" }
+ytdl-login = { path = "crates/ytdlp/ytdl-login" }
+serde_json = "1"
+rustls = { version = "0.21.12", features = ["dangerous_configuration"] }
+mdns-sd = { version = "0.5.10", default-features = false }
+tiny_http = "0.12"
+oxideav-midi = "0.0.5"
+oxideav-mod = "0.0.11"
+oxideav-s3m = "0.0.9"
+oxideav-audio-filter = "0.1.2"
+faust-types = { version = "0.2", default-features = false }
+oxideav-tta = "0.0.4"
+oxideav-mp1 = "0.0.7"
+oxideav-mp2 = "0.0.11"
+oxideav-speex = "0.0.12"
+oxideav-ac3 = "0.0.12"
+oxideav-ac4 = "0.0.9"
+oxideav-dts = "0.0.3"
+oxideav-wma = "0.0.5"
+oxideav-musepack = "0.0.4"
+oxideav-shorten = "0.0.4"
+nihav_core = { path = "crates/nihav/nihav-core", default-features = false, features = ["decoders", "demuxers"] }
+nihav_realmedia = { path = "crates/nihav/nihav-realmedia", default-features = false, features = ["demuxer_real", "decoder_realaudio144", "decoder_realaudio288", "decoder_cook", "decoder_ralf"] }
+nihav_commonfmt = { path = "crates/nihav/nihav-commonfmt", default-features = false, features = ["decoder_sipro", "decoder_atrac3", "decoder_ts102366"] }
+nihav_mpeg = { path = "crates/nihav/nihav-mpeg", default-features = false, features = ["decoder_aac"] }
+
+# Local patch of oxideav-midi 0.0.5: SF2 preset resolution used to abort on
+# the global preset/instrument zones (no instrument / sampleID generator),
+# which made almost every FluidR3 preset fall back to the tone generator.
+# The vendored copy skips those zones instead.
+[patch.crates-io]
+oxideav-midi = { path = "crates/oxideav-midi" }
+
+# The ported OptimFROG core in `openfrog` performs packed/unaligned reads and
+# relies on these settings, which Cargo ignores in a dependency's own manifest.
+[profile.dev.package.openfrog]
+debug-assertions = false
+overflow-checks = false
+
+[profile.test.package.openfrog]
+debug-assertions = false
+overflow-checks = false
 
 [profile.release]
 codegen-units = 1
 lto = true
-opt-level = "z"
+opt-level = "s"
 panic = "abort"
 strip = true

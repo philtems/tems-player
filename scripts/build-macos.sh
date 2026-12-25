@@ -29,3 +29,5 @@ export LIBOPUS_STATIC=1
 cargo zigbuild --target aarch64-apple-darwin --release
 export BINDGEN_EXTRA_CLANG_ARGS="--target=x86_64-apple-macosx26.1 -D__has_attribute(x)=0"
 cargo zigbuild --target x86_64-apple-darwin --release
+
+lipo -create -output ./Binaries/macOS/tems-player ./target/aarch64-apple-darwin/release/tems-player ./target/x86_64-apple-darwin/release/tems-player

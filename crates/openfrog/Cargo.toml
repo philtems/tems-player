@@ -1,0 +1,30 @@
+[package]
+name = "openfrog"
+version = "1.0.0"
+edition = "2021"
+authors = ["Philippe TEMESI"]
+homepage = "https://www.tems.be"
+description = "Pure Rust OptimFROG/OFR decoder and encoder with encoding progress reporting"
+license = "MIT"
+
+[package.metadata]
+author = "Philippe TEMESI"
+website = "https://www.tems.be"
+year = "2026"
+
+[lib]
+name = "openfrog"
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = 2
+
+[profile.dev]
+opt-level = 1
+debug-assertions = false
+overflow-checks = false
+
+[profile.test]
+opt-level = 1
+debug-assertions = false
+overflow-checks = false
