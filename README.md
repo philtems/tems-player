@@ -97,7 +97,9 @@ cargo run --release --
 cargo run --release -- --console ./song.flac
 ```
 
-The repository also contains specialized `scripts/build-macos.sh` and `scripts/build-musl.sh` scripts for particular cross/portable build setups. These are not the standard build path and have additional toolchain and SDK/container prerequisites; consult each script before using it.
+The repository also contains specialized `scripts/build-macos.sh` and `scripts/build-windows.sh` scripts for particular cross/portable build setups. These are not the standard build path and have additional toolchain and SDK/container prerequisites; consult each script before using it.
+
+`scripts/build-windows.sh` builds the Windows executable for `x86_64-pc-windows-gnu`, compresses it with `lxp --good`, and packages it with the bundled SoundFont banks into an English NSIS installer under `dist/windows/`. It requires Cargo, `lxp`, ImageMagick (`convert`), and an NSIS `makensis` launcher (`makensis` or `nsis-linux-makensis`). Set `WIN_EXE=/path/to/tems-player.exe` to package an existing Windows executable instead of building one.
 
 ## Command-line usage
 
