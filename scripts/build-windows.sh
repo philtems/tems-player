@@ -8,6 +8,7 @@ APP_NAME="TeMS Player"
 APP_ID="tems-player"
 APP_PUBLISHER="Philippe TEMESI"
 APP_EXE="tems-player.exe"
+APP_HELPER_EXE="ytdl-login.exe"
 APP_TARGET="${WINDOWS_TARGET:-x86_64-pc-windows-gnu}"
 DIST_DIR="${DIST_DIR:-$ROOT_DIR/dist/windows}"
 PAYLOAD_DIR="$DIST_DIR/payload"
@@ -30,6 +31,9 @@ Usage: scripts/build-windows.sh
 Environment variables:
   WINDOWS_TARGET   Rust target to build (default: x86_64-pc-windows-gnu)
   WIN_EXE          Use an existing Windows executable instead of building it
+  WIN_YTDL_LOGIN_EXE
+                   Use an existing YouTube login helper instead of building it
+                   (defaults to ytdl-login.exe next to WIN_EXE when WIN_EXE is set)
   DIST_DIR         Output directory (default: dist/windows)
   APP_ICON_SOURCE  Source icon PNG (default: icon/be.tems.tems-player.png)
   MAKENSIS         Path to the makensis launcher (auto-detected otherwise)
@@ -52,14 +56,24 @@ if [[ -n "${WIN_EXE:-}" ]]; then
     [[ -f "$WIN_EXE" ]] || fail "WIN_EXE does not exist: $WIN_EXE"
     BUILT_EXE="$WIN_EXE"
     printf 'Using existing Windows executable: %s\n' "$BUILT_EXE"
+    if [[ -z "${WIN_YTDL_LOGIN_EXE:-}" ]]; then
+        WIN_DIR="$(dirname -- "$WIN_EXE")"
+        if [[ -f "$WIN_DIR/$APP_HELPER_EXE" ]]; then
+            WIN_YTDL_LOGIN_EXE="$WIN_DIR/$APP_HELPER_EXE"
+        else
+            fail "YouTube login helper not found: $WIN_DIR/$APP_HELPER_EXE (build it or set WIN_YTDL_LOGIN_EXE)"
+        fi
+    fi
 else
     need_command cargo
-    printf 'Building %s for target %s...\n' "$APP_NAME" "$APP_TARGET"
-    (cd "$ROOT_DIR" && cargo build --release --target "$APP_TARGET")
+    printf 'Building %s and %s for target %s...\n' "$APP_NAME" "$APP_HELPER_EXE" "$APP_TARGET"
+    (cd "$ROOT_DIR" && cargo build --release --target "$APP_TARGET" --bin tems-player --bin ytdl-login)
     BUILT_EXE="$ROOT_DIR/target/$APP_TARGET/release/$APP_EXE"
+    WIN_YTDL_LOGIN_EXE="$ROOT_DIR/target/$APP_TARGET/release/$APP_HELPER_EXE"
 fi
 
 [[ -f "$BUILT_EXE" ]] || fail "Windows executable not found: $BUILT_EXE"
+[[ -f "$WIN_YTDL_LOGIN_EXE" ]] || fail "YouTube login helper not found: $WIN_YTDL_LOGIN_EXE"
 [[ -f "$ICON_SOURCE" ]] || fail "application icon not found: $ICON_SOURCE"
 
 MAKENSIS_BIN="${MAKENSIS:-}"
@@ -78,6 +92,7 @@ rm -rf "$PAYLOAD_DIR"
 mkdir -p "$PAYLOAD_DIR"
 
 cp -f "$BUILT_EXE" "$PAYLOAD_DIR/$APP_EXE"
+cp -f "$WIN_YTDL_LOGIN_EXE" "$PAYLOAD_DIR/$APP_HELPER_EXE"
 
 if [[ -d "$SF2_DIR" ]]; then
     mkdir -p "$PAYLOAD_DIR/sf2"
@@ -97,6 +112,13 @@ lxp --good "$PAYLOAD_DIR/$APP_EXE"
 EXE_SIZE_AFTER="$(stat -c '%s' "$PAYLOAD_DIR/$APP_EXE")"
 lxp -t "$PAYLOAD_DIR/$APP_EXE" >/dev/null
 printf 'Compressed executable: %s -> %s bytes\n' "$EXE_SIZE_BEFORE" "$EXE_SIZE_AFTER"
+
+HELPER_SIZE_BEFORE="$(stat -c '%s' "$PAYLOAD_DIR/$APP_HELPER_EXE")"
+printf 'Compressing %s with lxp --good...\n' "$PAYLOAD_DIR/$APP_HELPER_EXE"
+lxp --good "$PAYLOAD_DIR/$APP_HELPER_EXE"
+HELPER_SIZE_AFTER="$(stat -c '%s' "$PAYLOAD_DIR/$APP_HELPER_EXE")"
+lxp -t "$PAYLOAD_DIR/$APP_HELPER_EXE" >/dev/null
+printf 'Compressed helper: %s -> %s bytes\n' "$HELPER_SIZE_BEFORE" "$HELPER_SIZE_AFTER"
 
 OUTFILE="$DIST_DIR/TeMS-Player-Setup-$APP_VERSION.exe"
 printf 'Building installer with %s...\n' "$MAKENSIS_BIN"

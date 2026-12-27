@@ -37,6 +37,17 @@
 
 !define UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\${APP_ID}"
 !define APP_ICON_DEST "tems-player.ico"
+!define APP_REG_KEY "Software\${APP_ID}"
+
+!define MULTIUSER_EXECUTIONLEVEL Highest
+!define MULTIUSER_MUI
+!define MULTIUSER_INSTALLMODE_COMMANDLINE
+!define MULTIUSER_INSTALLMODE_INSTDIR "${APP_ID}"
+!define MULTIUSER_USE_PROGRAMFILES64
+!define MULTIUSER_INSTALLMODE_DEFAULT_REGISTRY_KEY "${APP_REG_KEY}"
+!define MULTIUSER_INSTALLMODE_DEFAULT_REGISTRY_VALUENAME "InstallMode"
+!define MULTIUSER_INSTALLMODE_INSTDIR_REGISTRY_KEY "${APP_REG_KEY}"
+!define MULTIUSER_INSTALLMODE_INSTDIR_REGISTRY_VALUENAME "InstallDir"
 
 !ifdef APP_ICON
   !define MUI_ICON "${APP_ICON}"
@@ -44,6 +55,7 @@
 !endif
 
 !include "MUI2.nsh"
+!include "MultiUser.nsh"
 !include "LogicLib.nsh"
 
 Name "${APP_NAME}"
@@ -51,9 +63,7 @@ Caption "${APP_NAME} ${APP_VERSION}"
 BrandingText "${APP_NAME} ${APP_VERSION}"
 OutFile "${OUTFILE}"
 Unicode True
-RequestExecutionLevel user
-InstallDir "$LOCALAPPDATA\Programs\${APP_ID}"
-InstallDirRegKey HKCU "${UNINST_KEY}" "InstallLocation"
+InstallDir "$PROGRAMFILES64\${APP_ID}"
 ShowInstDetails show
 ShowUnInstDetails show
 SetCompressor /SOLID lzma
@@ -69,6 +79,7 @@ VIAddVersionKey "LegalCopyright" "${APP_COPYRIGHT}"
 !define MUI_ABORTWARNING
 !define MUI_FINISHPAGE_RUN "$INSTDIR\${APP_EXE}"
 !insertmacro MUI_PAGE_WELCOME
+!insertmacro MULTIUSER_PAGE_INSTALLMODE
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES
 !insertmacro MUI_PAGE_FINISH
@@ -79,11 +90,13 @@ VIAddVersionKey "LegalCopyright" "${APP_COPYRIGHT}"
 !insertmacro MUI_LANGUAGE "${APP_LANGUAGE}"
 
 Function .onInit
-  SetShellVarContext current
+  SetRegView 64
+  !insertmacro MULTIUSER_INIT
 FunctionEnd
 
 Function un.onInit
-  SetShellVarContext current
+  SetRegView 64
+  !insertmacro MULTIUSER_UNINIT
 FunctionEnd
 
 Section "Application files" SEC_APP
@@ -96,20 +109,29 @@ Section "Application files" SEC_APP
   File "/oname=${APP_ICON_DEST}" "${APP_ICON}"
 !endif
 
-  WriteRegStr HKCU "${UNINST_KEY}" "DisplayName" "${APP_NAME}"
-  WriteRegStr HKCU "${UNINST_KEY}" "DisplayVersion" "${APP_VERSION}"
-  WriteRegStr HKCU "${UNINST_KEY}" "Publisher" "${APP_PUBLISHER}"
-  WriteRegStr HKCU "${UNINST_KEY}" "URLInfoAbout" "${APP_URL}"
-  WriteRegStr HKCU "${UNINST_KEY}" "InstallLocation" "$INSTDIR"
+  ${If} $MultiUser.InstallMode == "AllUsers"
+    StrCpy $0 "/AllUsers"
+  ${Else}
+    StrCpy $0 "/CurrentUser"
+  ${EndIf}
+
+  WriteRegStr SHCTX "${APP_REG_KEY}" "${MULTIUSER_INSTALLMODE_DEFAULT_REGISTRY_VALUENAME}" "$MultiUser.InstallMode"
+  WriteRegStr SHCTX "${APP_REG_KEY}" "${MULTIUSER_INSTALLMODE_INSTDIR_REGISTRY_VALUENAME}" "$INSTDIR"
+
+  WriteRegStr SHCTX "${UNINST_KEY}" "DisplayName" "${APP_NAME}"
+  WriteRegStr SHCTX "${UNINST_KEY}" "DisplayVersion" "${APP_VERSION}"
+  WriteRegStr SHCTX "${UNINST_KEY}" "Publisher" "${APP_PUBLISHER}"
+  WriteRegStr SHCTX "${UNINST_KEY}" "URLInfoAbout" "${APP_URL}"
+  WriteRegStr SHCTX "${UNINST_KEY}" "InstallLocation" "$INSTDIR"
 !ifdef APP_ICON
-  WriteRegStr HKCU "${UNINST_KEY}" "DisplayIcon" "$INSTDIR\${APP_ICON_DEST},0"
+  WriteRegStr SHCTX "${UNINST_KEY}" "DisplayIcon" "$INSTDIR\${APP_ICON_DEST},0"
 !else
-  WriteRegStr HKCU "${UNINST_KEY}" "DisplayIcon" "$INSTDIR\${APP_EXE},0"
+  WriteRegStr SHCTX "${UNINST_KEY}" "DisplayIcon" "$INSTDIR\${APP_EXE},0"
 !endif
-  WriteRegStr HKCU "${UNINST_KEY}" "UninstallString" '"$INSTDIR\uninstall.exe"'
-  WriteRegStr HKCU "${UNINST_KEY}" "QuietUninstallString" '"$INSTDIR\uninstall.exe" /S'
-  WriteRegDWORD HKCU "${UNINST_KEY}" "NoModify" 1
-  WriteRegDWORD HKCU "${UNINST_KEY}" "NoRepair" 1
+  WriteRegStr SHCTX "${UNINST_KEY}" "UninstallString" '"$INSTDIR\uninstall.exe" $0'
+  WriteRegStr SHCTX "${UNINST_KEY}" "QuietUninstallString" '"$INSTDIR\uninstall.exe" /S $0'
+  WriteRegDWORD SHCTX "${UNINST_KEY}" "NoModify" 1
+  WriteRegDWORD SHCTX "${UNINST_KEY}" "NoRepair" 1
 SectionEnd
 
 !ifndef APP_NO_STARTMENU
@@ -123,12 +145,13 @@ SectionEnd
 !endif
 
 Section "Uninstall"
-  SetShellVarContext current
-
 !ifndef APP_NO_STARTMENU
   Delete "$SMPROGRAMS\${APP_NAME}.lnk"
 !endif
 
-  DeleteRegKey HKCU "${UNINST_KEY}"
+  DeleteRegKey SHCTX "${UNINST_KEY}"
+  DeleteRegValue SHCTX "${APP_REG_KEY}" "${MULTIUSER_INSTALLMODE_DEFAULT_REGISTRY_VALUENAME}"
+  DeleteRegValue SHCTX "${APP_REG_KEY}" "${MULTIUSER_INSTALLMODE_INSTDIR_REGISTRY_VALUENAME}"
+  DeleteRegKey /ifempty SHCTX "${APP_REG_KEY}"
   RMDir /r "$INSTDIR"
 SectionEnd

@@ -99,7 +99,7 @@ cargo run --release -- --console ./song.flac
 
 The repository also contains specialized `scripts/build-macos.sh` and `scripts/build-windows.sh` scripts for particular cross/portable build setups. These are not the standard build path and have additional toolchain and SDK/container prerequisites; consult each script before using it.
 
-`scripts/build-windows.sh` builds the Windows executable for `x86_64-pc-windows-gnu`, compresses it with `lxp --good`, and packages it with the bundled SoundFont banks into an English NSIS installer under `dist/windows/`. It requires Cargo, `lxp`, ImageMagick (`convert`), and an NSIS `makensis` launcher (`makensis` or `nsis-linux-makensis`). Set `WIN_EXE=/path/to/tems-player.exe` to package an existing Windows executable instead of building one.
+`scripts/build-windows.sh` builds the Windows executable and the YouTube login helper (`ytdl-login.exe`) for `x86_64-pc-windows-gnu`, compresses them with `lxp --good`, and packages them with the bundled SoundFont banks into an English NSIS installer under `dist/windows/`. The installer offers a per-user installation or a global installation for all users of the computer (`/AllUsers` and `/CurrentUser` can also be passed on the command line). It requires Cargo, `lxp`, ImageMagick (`convert`), and an NSIS `makensis` launcher (`makensis` or `nsis-linux-makensis`). Set `WIN_EXE=/path/to/tems-player.exe` to package an existing Windows executable instead of building it; the helper is then taken from `WIN_YTDL_LOGIN_EXE` or from `ytdl-login.exe` next to `WIN_EXE`.
 
 ## Command-line usage
 
